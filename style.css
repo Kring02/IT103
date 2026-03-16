@@ -1,0 +1,63 @@
+body{
+    margin:0;
+    font-family: "Georgia", serif;
+    background:#f5f0e6;
+}
+
+/* Header */
+
+header{
+    text-align:center;
+    padding:30px;
+    background:#d8cfc4;
+    border-bottom:3px solid #b7a99a;
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+}
+
+header p{
+    font-style:italic;
+}
+
+/* Journal Layout */
+
+.journal-container{
+    width:70%;
+    margin:auto;
+    padding:40px;
+}
+
+/* Journal Entry */
+
+.journal-entry{
+    background:#fffdf7;
+    border-left:6px solid #c8a97e;
+    padding:20px;
+    margin-bottom:25px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.journal-entry h2{
+    margin-top:0;
+    color:#6b4f3b;
+}
+
+/* Notebook line effect */
+
+.journal-entry p{
+    line-height:1.8;
+    border-bottom:1px dashed #ddd;
+    padding-bottom:10px;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#d8cfc4;
+    margin-top:30px;
+}
